@@ -14,6 +14,9 @@
 ## Objective Function
 * Min Z = \sum_{t = 1}^{T} \sum_{j = 1}^{M} D_{j} * c_{j} \sum_{i = 1}^{N} x_{ij}^{t} * c_{ij}
 ## Subject to
-
+* Number of active depot nodes LEQ to Max_D
+* Number of assigned customers to a given depot LEQ to Max_I
+* Each customer must be serviced exactly one time
+* Customer can only be serviced by an active depot
 
 
