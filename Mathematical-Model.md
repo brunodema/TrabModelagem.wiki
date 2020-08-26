@@ -17,6 +17,6 @@
 1 - Number of active depot nodes LEQ to Max_D\
 2 - Each customer must be serviced exactly one time\
 3(a) - Number of assigned customers to a given depot LEQ to Max_I\
-3(b) - A Customer can only be serviced by an active depot\
+3(b) - A Customer can only be serviced by an active depot
 
 
