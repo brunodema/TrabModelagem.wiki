@@ -20,3 +20,8 @@
 \* Assuming 80.000.000 divided by the estimated population of Brazil 211.990.350 (IBGE, 2020)\
 \** Percentage considering global population\
 \*** Average value from data presented in the report
+
+* Average medical centers: 120,5
+* Average endangered population percentage: 36,6%
+* Average endangered population: 1.948.626 * 36,6% = 713.197,1
+* Endangered persons per medical centers: 713.197,1/120,5 = 5.918,6
