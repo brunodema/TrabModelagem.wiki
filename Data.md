@@ -25,3 +25,22 @@
 * Average endangered population percentage: 36,6%
 * Average endangered population: 1.948.626 * 36,6% = 713.197,1
 * Endangered persons per medical centers: 713.197,1/120,5 = 5.918,6
+
+## Sample instance
+Settings:
+* time_periods = 2
+* max_depot_nodes_per_period = 20
+* max_nodes_per_depot = 3.000
+* depot_usage_cost = 1000,00
+* n_depots = 15
+* n_nodes = 60.000
+* x_dim = 1.000
+* y_dim = 1.000
+* depot_creation_radius = 100
+* RNG seed = 1.000
+
+Instance:\
+![](https://i.ibb.co/ZHwSd8L/instance.png)\
+Solution:\
+![](https://i.ibb.co/pKM7MWd/solution-0.png)\
+![](https://i.ibb.co/n8hMpKR/solution-1.png)
