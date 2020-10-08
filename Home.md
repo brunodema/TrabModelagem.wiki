@@ -29,4 +29,13 @@ Example usage: ./PMedians [-f <arg> | -val <...args> | -dflt | -?] [-rng <arg>] 
 -help (-h) (-?)   Show program's usage message
 ```
 Essencialmente, é possível utilizar (1) um arquivo contendo os dados para o problema (desde que esteja de acordo com os padrões estruturais mencionados), (2) inserir manualmente os dados, ou (3) utilizar valores padrões para a geração de uma instância. Opções adicionais, como visualização da solução obtida, e direcionamento dos dados obtidos na mesma, também estão disponíveis.
+***
+# Testes em batelada
+Dentro da pasta 'TESTS', existe um script '.bat' para a execução de testes em batelada. Embora, atualmente, o script tenha que ser editado manualmente para funcionar adequadamente, o mesmo fornece um template básico para a execução de testes, e permite o uso de argumentos para facilitar o redirecionamento dos resultados.
+Dentre os argumentos utilizados pelo script, estão:
 
+* Caminho do executável 'PMedians.exe'
+* Diretório para publicação dos resultados
+* Arquivo para publicação de dados relacionados a solução das instâncias
+ 
+Os dados publicados no arquivo referente ao terceiro argumento do script são: upper bound, lower bound, gap, runtime, numero de variáveis e número de restrições. Apenas reitero que, o funcionamento funcionado aqui ocorre caso o script continue estruturado como publicado no repositório. Porém, como mencionado, ele pode servir de template para a criação de outros scripts, podendo ser alterado, por exemplo, o próprio número de argumentos do mesmo.
